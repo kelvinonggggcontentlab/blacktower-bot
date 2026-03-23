@@ -10,11 +10,5 @@
       "src": "/api/webhook",
       "dest": "/api/handler.py"
     }
-  ],
-  "env": {
-    "TELEGRAM_TOKEN": "@TELEGRAM_TOKEN",
-    "SUPABASE_URL": "@SUPABASE_URL",
-    "SUPABASE_KEY": "@SUPABASE_KEY",
-    "WHATSAPP_LINK": "@WHATSAPP_LINK"
-  }
+  ]
 }
