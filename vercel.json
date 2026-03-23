@@ -1,9 +1,15 @@
 {
   "version": 2,
+  "builds": [
+    {
+      "src": "api/handler.py",
+      "use": "@vercel/python"
+    }
+  ],
   "routes": [
     {
       "src": "/api/webhook",
-      "dest": "/api/handler.py"
+      "dest": "api/handler.py"
     }
   ]
 }
